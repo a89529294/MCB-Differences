@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 330" role="img" aria-label="汽車俯視圖,車頭與車尾各有一支車身阻尼器">
+ <g fill="#101820"><rect x="30" y="66" width="12" height="38" rx="3"/><rect x="198" y="66" width="12" height="38" rx="3"/><rect x="30" y="226" width="12" height="38" rx="3"/><rect x="198" y="226" width="12" height="38" rx="3"/></g>
+ <path d="M70 34 Q120 20 170 34 Q188 50 191 84 L194 140 L194 244 Q194 282 180 296 Q120 308 60 296 Q46 282 46 244 L46 140 L49 84 Q52 50 70 34 Z" fill="#EEF2F6" stroke="#101820" stroke-width="2.4"/>
+ <path d="M62 142 L178 142 L172 122 L68 122 Z" fill="#C9D3E0" stroke="#101820" stroke-width="1.4"/>
+ <rect x="62" y="142" width="116" height="82" rx="10" fill="#fff" stroke="#101820" stroke-width="1.4"/>
+ <path d="M62 224 L178 224 L172 246 L68 246 Z" fill="#C9D3E0" stroke="#101820" stroke-width="1.4"/>
+ <g stroke="#D1342B" stroke-width="7" stroke-linecap="round"><line x1="66" y1="62" x2="174" y2="62"/></g>
+ <g stroke="#0F7C8C" stroke-width="7" stroke-linecap="round"><line x1="66" y1="276" x2="174" y2="276"/></g>
+ <g fill="#101820"><circle cx="66" cy="62" r="7"/><circle cx="174" cy="62" r="7"/><circle cx="66" cy="276" r="7"/><circle cx="174" cy="276" r="7"/></g>
+</svg>

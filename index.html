@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>車身阻尼器怎麼比?機械式 MCB 與油壓式 Yamaha</title>
+    <meta
+      name="description"
+      content="用互動示範和圖解,比較機械式(MCB)與油壓式(Yamaha Performance Damper)車身阻尼器——為什麼沒有油與氣體的機械式,是越來越多車主的選擇。"
+    />
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="site-nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top">
+          <span class="mark">SPR<span>／</span>寧豪</span>
+          <span class="bsub">PERFORMANCE PARTS</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#demo">示範</a></li>
+          <li><a href="#compare">比較</a></li>
+          <li><a href="#faq">疑問</a></li>
+          <li>
+            <a
+              href="https://www.facebook.com/SPR.Racing/"
+              target="_blank"
+              rel="noopener"
+              >聯絡</a
+            >
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <header class="top" id="top">
+      <div class="wrap">
+        <div class="top-grid">
+          <div class="top-text">
+            <h1>車身阻尼器:機械式 vs 油壓式</h1>
+            <p class="lead">
+              MCB 和 Yamaha Performance Damper
+              都裝在車頭與車尾,吸收車身過彎、過坑洞時的微小變形
+            </p>
+            <ul class="key" aria-label="圖例">
+              <li>
+                <span class="swatch fr"></span><b>機械式</b>(無油、無氣體):MCB
+                車體強度控制器(Motion Control Beam,AISIN 開發)
+              </li>
+              <li>
+                <span class="swatch oil"></span><b>油壓式</b>(油加氮氣):Yamaha
+                Performance Damper、COX Body Damper
+              </li>
+            </ul>
+          </div>
+          <figure class="top-fig">
+            <img
+              src="images/hero-car-top.svg"
+              alt="汽車俯視圖:車頭紅色為機械式,車尾藍綠色為油壓式,僅作顏色說明"
+            />
+            <figcaption>兩種都是前後各一支;圖中顏色只是區分類型。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="demo" id="demo" aria-labelledby="demo-h">
+        <div class="wrap">
+          <h2 id="demo-h">一步一步看:車身晃動變大時,裡面發生什麼事</h2>
+          <p class="sub">
+            點「下一步」,看車身晃動由小變大時,兩種阻尼器裡面各自發生什麼事。實際動作只有微米等級(千分之一毫米),圖中已大幅誇大。
+          </p>
+
+          <div class="stepbar">
+            <ol class="step-tabs" aria-label="示範步驟">
+              <li><button type="button" data-step="0">1 沒有晃動</button></li>
+              <li><button type="button" data-step="1">2 小幅晃動</button></li>
+              <li><button type="button" data-step="2">3 大幅晃動</button></li>
+            </ol>
+            <div class="nav">
+              <button type="button" id="prev" class="ghost">上一步</button>
+              <button type="button" id="next" class="primary">下一步</button>
+            </div>
+          </div>
+          <p class="step-title" id="stepTitle" aria-live="polite"></p>
+
+          <div class="panels">
+            <article class="panel fr" aria-live="polite">
+              <h3>機械式(MCB)</h3>
+              <svg
+                viewBox="0 0 460 190"
+                role="img"
+                aria-label="機械式阻尼器動畫"
+              >
+                <defs>
+                  <radialGradient id="heatA">
+                    <stop offset="0" stop-color="#F2A33A" stop-opacity=".95" />
+                    <stop offset="1" stop-color="#F2A33A" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect
+                  x="390"
+                  y="86"
+                  width="48"
+                  height="10"
+                  rx="3"
+                  fill="#8A96A3"
+                />
+                <rect
+                  x="70"
+                  y="52"
+                  width="320"
+                  height="78"
+                  rx="9"
+                  fill="#F6F8FA"
+                  stroke="#101820"
+                  stroke-width="2.2"
+                />
+                <g
+                  id="mcbSprings"
+                  stroke="#101820"
+                  stroke-width="3"
+                  fill="none"
+                  stroke-linejoin="round"
+                ></g>
+                <g id="mcbRod">
+                  <rect
+                    x="22"
+                    y="86"
+                    width="310"
+                    height="10"
+                    rx="3"
+                    fill="#8A96A3"
+                  />
+                  <circle cx="22" cy="91" r="11" fill="#101820" />
+                  <circle cx="22" cy="91" r="4" fill="#fff" />
+                </g>
+                <ellipse
+                  id="mcbHeat"
+                  cx="275"
+                  cy="91"
+                  rx="62"
+                  ry="38"
+                  fill="url(#heatA)"
+                  opacity="0"
+                />
+                <g id="mcbPlates" fill="#D1342B"></g>
+                <circle cx="438" cy="91" r="11" fill="#101820" />
+                <circle cx="438" cy="91" r="4" fill="#fff" />
+                <text
+                  x="150"
+                  y="40"
+                  font-size="12"
+                  font-weight="700"
+                  text-anchor="middle"
+                  fill="#101820"
+                >
+                  碟形彈簧
+                </text>
+                <text
+                  x="275"
+                  y="40"
+                  font-size="12"
+                  font-weight="700"
+                  text-anchor="middle"
+                  fill="#D1342B"
+                >
+                  阻尼片
+                </text>
+                <text
+                  x="22"
+                  y="124"
+                  font-size="11"
+                  text-anchor="middle"
+                  fill="#44505C"
+                >
+                  固定點
+                </text>
+                <text
+                  x="438"
+                  y="124"
+                  font-size="11"
+                  text-anchor="middle"
+                  fill="#44505C"
+                >
+                  固定點
+                </text>
+              </svg>
+              <p class="stage" id="mcbStage"></p>
+              <p class="detail" id="mcbDetail"></p>
+            </article>
+
+            <article class="panel oil" aria-live="polite">
+              <h3>油壓式(Yamaha 系)</h3>
+              <svg
+                viewBox="0 0 460 190"
+                role="img"
+                aria-label="油壓式阻尼器動畫"
+              >
+                <defs>
+                  <radialGradient id="heatB">
+                    <stop offset="0" stop-color="#F2A33A" stop-opacity=".95" />
+                    <stop offset="1" stop-color="#F2A33A" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect
+                  x="390"
+                  y="86"
+                  width="48"
+                  height="10"
+                  rx="3"
+                  fill="#8A96A3"
+                />
+                <rect
+                  x="70"
+                  y="52"
+                  width="320"
+                  height="78"
+                  rx="9"
+                  fill="#F6F8FA"
+                  stroke="#101820"
+                  stroke-width="2.2"
+                />
+                <rect
+                  id="oilOil"
+                  x="74"
+                  y="56"
+                  width="250"
+                  height="70"
+                  rx="6"
+                  fill="#0F7C8C"
+                  opacity=".15"
+                />
+                <rect
+                  x="324"
+                  y="56"
+                  width="62"
+                  height="70"
+                  rx="6"
+                  fill="#E8EDF2"
+                />
+                <g id="oilGas" fill="#0F7C8C"></g>
+                <rect
+                  id="oilFloat"
+                  x="318"
+                  y="56"
+                  width="8"
+                  height="70"
+                  fill="#101820"
+                />
+                <g id="oilRod">
+                  <rect
+                    x="22"
+                    y="86"
+                    width="176"
+                    height="10"
+                    rx="3"
+                    fill="#8A96A3"
+                  />
+                  <circle cx="22" cy="91" r="11" fill="#101820" />
+                  <circle cx="22" cy="91" r="4" fill="#fff" />
+                  <rect x="190" y="56" width="12" height="70" fill="#101820" />
+                  <rect x="192" y="70" width="8" height="8" fill="#F6F8FA" />
+                  <rect x="192" y="104" width="8" height="8" fill="#F6F8FA" />
+                </g>
+                <ellipse
+                  id="oilHeat"
+                  cx="196"
+                  cy="91"
+                  rx="52"
+                  ry="38"
+                  fill="url(#heatB)"
+                  opacity="0"
+                />
+                <g id="oilDots" fill="#0F7C8C"></g>
+                <circle cx="438" cy="91" r="11" fill="#101820" />
+                <circle cx="438" cy="91" r="4" fill="#fff" />
+                <text
+                  x="196"
+                  y="40"
+                  font-size="12"
+                  font-weight="700"
+                  text-anchor="middle"
+                  fill="#0F7C8C"
+                >
+                  活塞與閥門
+                </text>
+                <text
+                  x="355"
+                  y="40"
+                  font-size="12"
+                  font-weight="700"
+                  text-anchor="middle"
+                  fill="#101820"
+                >
+                  氮氣室
+                </text>
+                <text
+                  x="22"
+                  y="124"
+                  font-size="11"
+                  text-anchor="middle"
+                  fill="#44505C"
+                >
+                  固定點
+                </text>
+                <text
+                  x="438"
+                  y="124"
+                  font-size="11"
+                  text-anchor="middle"
+                  fill="#44505C"
+                >
+                  固定點
+                </text>
+              </svg>
+              <p class="stage" id="oilStage"></p>
+              <p class="detail" id="oilDetail"></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="compare" id="compare" aria-labelledby="cp-h">
+        <div class="wrap">
+          <h2 id="cp-h">重點差異:機械式 vs 油壓式</h2>
+          <div class="table-scroll">
+            <table id="cmp">
+              <thead>
+                <tr>
+                  <th scope="col">項目</th>
+                  <th scope="col" class="fr">機械式(MCB)</th>
+                  <th scope="col" class="oil">油壓式(Yamaha 系)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">裝在車頭車尾,吸掉車身晃動</th>
+                  <td colspan="2" class="both">✓ 兩者都是</td>
+                </tr>
+                <tr data-kind="diff">
+                  <th scope="row">小動作就有阻尼</th>
+                  <td>
+                    <span class="ok">✓ </span
+                    ><span class="note">從微小動作就有阻尼,不靠油流</span>
+                  </td>
+                  <td>
+                    <span class="ok">✓ </span
+                    ><span class="note">Yamaha 稱針對微米等級的位移最佳化</span>
+                  </td>
+                </tr>
+                <tr data-kind="diff">
+                  <th scope="row">撐住車身又吸震</th>
+                  <td>
+                    <span class="ok">✓ </span
+                    ><span class="note"
+                      >碟形彈簧像拉桿一樣撐住車身,同時吸震</span
+                    >
+                  </td>
+                  <td>
+                    <span class="note"
+                      >以阻尼為主。Yamaha
+                      的設計理念是重視車身的「黏性」,而非「剛性」</span
+                    >
+                  </td>
+                </tr>
+                <tr data-kind="diff">
+                  <th scope="row">構造與保養</th>
+                  <td>
+                    <span class="ok">✓ </span
+                    ><span class="note"
+                      >沒有油與氣體,不會有漏油問題;保固與保養細節請諮詢業務人員</span
+                    >
+                  </td>
+                  <td><span class="note">內有油、氮氣、閥門與密封件</span></td>
+                </tr>
+                <tr data-kind="diff">
+                  <th scope="row">產品歷史</th>
+                  <td>
+                    <span class="no">✗ </span
+                    ><span class="note">AISIN(豐田集團)近年推出的新設計</span>
+                  </td>
+                  <td>
+                    <span class="ok">✓ </span
+                    ><span class="note"
+                      >2001 年起搭載於原廠車(Toyota Crown Athlete VX),2020
+                      年累計生產達 200 萬支</span
+                    >
+                  </td>
+                </tr>
+                <tr data-kind="diff">
+                  <th scope="row">應用範圍</th>
+                  <td>
+                    <span class="no">✗ </span
+                    ><span class="note">目前產品以汽車為主</span>
+                  </td>
+                  <td>
+                    <span class="ok">✓ </span
+                    ><span class="note">汽車之外,也有機車等版本</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="fq-h">
+        <div class="wrap">
+          <h2 id="fq-h">常見疑問</h2>
+          <details>
+            <summary>什麼是「阻尼」?</summary>
+            <div class="ans">
+              <p>
+                讓晃動快點停下來的力。沒有阻尼時,車身受力後會像彈簧一樣來回擺好幾下;有阻尼時,晃動的能量被消耗掉,幾下就穩住。
+              </p>
+              <img
+                src="images/damping-curve.svg"
+                alt="阻尼示意曲線:有阻尼時晃動較小且更快平息"
+                loading="lazy"
+              />
+              <p class="fine">概念示意,不是實測曲線。</p>
+            </div>
+          </details>
+          <details>
+            <summary>跟拉桿、結構桿有什麼不同?</summary>
+            <div class="ans">
+              <p>
+                拉桿只負責「撐住」,把車身兩點鎖在一起。MCB
+                的碟形彈簧剛性夠高,本來就有類似的支撐效果,但它還多了一件事:阻尼片會把晃動的能量吸收掉。等於一支零件同時做拉桿和阻尼器的工作——撐得住,也吸得掉。
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>需要保養嗎?用久了會壞嗎?</summary>
+            <div class="ans">
+              <p>
+                沒有油、沒有高壓氣體,所以沒有漏油或氣壓衰退的問題。保固與保養細節請諮詢業務人員。
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>只裝前面或後面一支可以嗎?</summary>
+            <div class="ans">
+              <p>MCB 是前後成套設計,車頭車尾一起吸收,車身的反應會比較一致。</p>
+            </div>
+          </details>
+          <details>
+            <summary>我的車可以裝嗎?要去哪裡買?</summary>
+            <div class="ans">
+              <p>
+                MCB
+                是各車款專用設計,附有專用支架。想知道你的車有沒有對應套件、安裝與價格,直接私訊
+                <a
+                  href="https://www.facebook.com/SPR.Racing/"
+                  target="_blank"
+                  rel="noopener"
+                  >SPR 寧豪</a
+                >
+                詢問。
+              </p>
+            </div>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <h2 class="src-h">資料來源</h2>
+        <ul class="src">
+          <li>
+            <a
+              href="https://www.aisinaftermarket.jp/en/sports-exterior/mcb.html"
+              target="_blank"
+              rel="noopener"
+              >AISIN Aftermarket:MCB</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.sprracing.com.tw/motion-control-beam"
+              target="_blank"
+              rel="noopener"
+              >SPR 寧豪:MCB 系列</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://global.yamaha-motor.com/business/pd/about/structure"
+              target="_blank"
+              rel="noopener"
+              >Yamaha:Performance Damper 基本構造</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://global.yamaha-motor.com/business/pd/about/history/"
+              target="_blank"
+              rel="noopener"
+              >Yamaha:Performance Damper 沿革</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.autoexe.co.jp/en/?page_id=22214"
+              target="_blank"
+              rel="noopener"
+              >AutoExe:Motion Control Beam 結構說明</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://global.yamaha-motor.com/business/pd/about/principle/"
+              target="_blank"
+              rel="noopener"
+              >Yamaha:Performance Damper 原理</a
+            >
+          </li>
+        </ul>
+        <p class="fine">
+          本頁由
+          <a
+            href="https://www.facebook.com/SPR.Racing/"
+            target="_blank"
+            rel="noopener"
+            >SPR 寧豪 </a
+          >整理
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

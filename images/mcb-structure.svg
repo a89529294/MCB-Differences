@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" role="img" aria-label="機械式阻尼器內部結構概念圖:碟形彈簧與阻尼片" font-family="Noto Sans TC, PingFang TC, Microsoft JhengHei, sans-serif">
+ <rect x="14" y="92" width="612" height="12" rx="3" fill="#8A96A3"/>
+ <rect x="96" y="58" width="448" height="80" rx="10" fill="#F6F8FA" stroke="#101820" stroke-width="2.4"/>
+ <rect x="96" y="92" width="448" height="12" fill="#8A96A3"/>
+ <path d="M118 76 L132 98 L118 120" fill="none" stroke="#101820" stroke-width="3.2" stroke-linejoin="round"/><path d="M135 76 L149 98 L135 120" fill="none" stroke="#101820" stroke-width="3.2" stroke-linejoin="round"/><path d="M152 76 L166 98 L152 120" fill="none" stroke="#101820" stroke-width="3.2" stroke-linejoin="round"/><path d="M169 76 L183 98 L169 120" fill="none" stroke="#101820" stroke-width="3.2" stroke-linejoin="round"/><path d="M186 76 L200 98 L186 120" fill="none" stroke="#101820" stroke-width="3.2" stroke-linejoin="round"/><path d="M203 76 L217 98 L203 120" fill="none" stroke="#101820" stroke-width="3.2" stroke-linejoin="round"/><path d="M220 76 L234 98 L220 120" fill="none" stroke="#101820" stroke-width="3.2" stroke-linejoin="round"/><rect x="268" y="80" width="9" height="36" fill="#D1342B"/><rect x="283" y="80" width="9" height="36" fill="#D1342B"/><rect x="298" y="80" width="9" height="36" fill="#D1342B"/><rect x="313" y="80" width="9" height="36" fill="#D1342B"/>
+ <circle cx="26" cy="98" r="13" fill="#101820"/><circle cx="26" cy="98" r="5" fill="#fff"/>
+ <circle cx="614" cy="98" r="13" fill="#101820"/><circle cx="614" cy="98" r="5" fill="#fff"/>
+ <g font-size="13" font-weight="700" fill="#101820" text-anchor="middle"><text x="182" y="32">碟形彈簧</text><text x="312" y="32" fill="#D1342B">阻尼片</text><text x="320" y="166">外殼</text><text x="30" y="132">車身固定點</text><text x="610" y="132">車身固定點</text></g>
+ <g font-size="11" fill="#5A6572" text-anchor="middle"><text x="182" y="48">負責撐住</text><text x="312" y="48">負責吸震</text></g>
+ <g stroke="#101820" stroke-width="1"><line x1="182" y1="54" x2="182" y2="72"/></g><g stroke="#D1342B" stroke-width="1"><line x1="312" y1="54" x2="312" y2="76"/></g>
+ <text x="320" y="214" font-size="11" fill="#5A6572" text-anchor="middle">概念示意圖(縱向剖面),非任何品牌實際內部圖</text>
+</svg>
